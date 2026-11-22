@@ -27,6 +27,7 @@
 * [TextEntryDialogPassword](TextEntryDialogPassword/README.md) shows how to create a password TextEntryDialog dialog with wxTextEntryDialog.
 * [TextEntryDialogMultiline](TextEntryDialogMultiline/README.md) shows how to create a multiline TextEntryDialog dialog with wxTextEntryDialog.
 * [UserDialogShowWindowModal](UserDialogShowWindowModal/README.md) shows how to create a UserDialog with wxDialog using ShowWindowModal method.
+* [Wiggly](Wiggly/README.md) shows how to create an user widget with wxPanel.
 
 ## Build and run
 
