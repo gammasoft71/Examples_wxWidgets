@@ -11,7 +11,7 @@ namespace MessageDialogExample {
     Frame() : wxFrame {nullptr, wxID_ANY, "MessageDialog example"} {
       buttonShowMessage->Bind(wxEVT_BUTTON, [&](wxCommandEvent& event) {
         labelDialogResult->SetLabelText("Result = ");
-        auto messageDialog = wxMessageDialog {this, "Hello, World!", "Message", wxOK|wxCANCEL};
+        auto messageDialog = wxMessageDialog {this, "Hello, World!", "Message", wxOK|wxCANCEL|wxICON_WARNING};
         labelDialogResult->SetLabelText(wxString::Format("Result = %s", messageDialog.ShowModal() == wxID_OK ? "wxOK" : "wxCANCEL"));
       });
     }
